@@ -1,0 +1,35 @@
+# 绳墨（shengmo）— diagram-maker 收编版
+
+> 绳墨 — 收编存档与社区延续版 of awslabs/diagram-maker (A library to display an interactive editor for any graph-like data.)
+
+## About
+
+- Upstream project: https://github.com/awslabs/diagram-maker
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: Apache-2.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- cypress/
+- docs/
+- integ/
+- src/
+- storybook/
+
+## Key files
+- .browserslistrc
+- .editorconfig
+- .eslintrc
+- .gitignore
+- .npmignore
+- ACKNOWLEDGMENTS.md
+- CHANGELOG.md
+- CODE_OF_CONDUCT.md
+- CONTRIBUTING.md
+- LICENSE
