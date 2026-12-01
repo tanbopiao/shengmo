@@ -33,3 +33,9 @@ not the original project.
 - CODE_OF_CONDUCT.md
 - CONTRIBUTING.md
 - LICENSE
+
+## Standards anchor
+
+This repository is part of the ZONGYUAN-ROOT preservation network.
+Standards anchor: Xuanji — canonical: https://aihub.caict.ac.cn/codes/ZONGYUANROOT/xuanji · mirror: https://github.com/tanbopiao/xuanji
+Upstream attribution unchanged (see About and NOTICE); the anchor asserts preservation-network membership and standards alignment only, not upstream participation.
